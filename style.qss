@@ -1,0 +1,43 @@
+QWidget {
+    background-color: white;
+    color: black;
+}
+
+QMenuBar {
+    background-color: #34495E;
+    color: white;
+    padding: 5px;
+}
+
+QToolBar {
+    background-color: #ECF0F1;
+    padding: 5px;
+}
+
+QToolButton {
+    background-color: white;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+QStatusBar {
+    background-color: #ECF0F1;
+    padding: 5px;
+}
+
+QMessageBox {
+    background-color: white;
+    color: black;
+}
+
+QPushButton {
+    border: 1px solid #E6E6E6;
+    border-radius: 4px;
+    padding: 5px;
+    width: auto;
+}
+
+#central {
+    background-color: white;
+}
